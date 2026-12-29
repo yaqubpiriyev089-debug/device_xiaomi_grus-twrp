@@ -5,8 +5,8 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_grus.mk
+    $(LOCAL_DIR)/pb_grus.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_grus-userdebug \
-    twrp_grus-eng
+    pb_grus-userdebug \
+    pb_grus-eng

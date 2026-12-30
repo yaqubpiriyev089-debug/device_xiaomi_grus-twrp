@@ -10,7 +10,8 @@ PRODUCT_RELEASE_NAME := grus
 $(call inherit-product, build/target/product/aosp_base.mk)
 
 # Inherit from our custom product configuration
-$(call inherit-product, vendor/twrp/config/common.mk)
+$(call inherit-product, vendor/pb/config/common.mk)
+
 
 # Inherit from grus device
 $(call inherit-product, device/xiaomi/grus/device.mk)
